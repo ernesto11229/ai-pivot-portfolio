@@ -1,0 +1,6 @@
+Attendees: CFO Maria, PM Jake, CSM Ernesto
+Goals: Faster month-end close, reduce manual reconciliations
+Notes:
+- They haven't adopted the new Bank Feeds feature
+- Pain: duplicate client communications and delayed approvals
+- Action: pilot the Bank Feeds + AP automation; review in 2 weeks
